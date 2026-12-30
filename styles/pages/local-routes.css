@@ -1,0 +1,173 @@
+.site-route:not(.partnership-route) {
+  color-scheme: light;
+  background: white;
+}
+
+[data-route-view] [data-aos]:not(.aos-animate) {
+  opacity: 1;
+  transform: none;
+}
+
+[data-route-accordion-panel][hidden],
+[data-route-tab-panel][hidden],
+.route-form-result[hidden] {
+  display: none !important;
+}
+
+[data-route-tab-panel]:not([hidden]) {
+  display: block !important;
+}
+
+.route-table-scroll {
+  max-width: 100%;
+  overflow: auto;
+}
+
+.route-open-widget:hover,
+.route-form-official:hover {
+  text-decoration: underline;
+}
+
+.route-form-result {
+  display: block;
+  padding: 12px 0;
+  font-size: 14px;
+}
+
+.route-form-official {
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.route-combobox {
+  position: relative;
+  min-width: 0;
+}
+
+.route-select {
+  width: 100%;
+  min-width: 0;
+  min-height: 39px;
+  padding: 7px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  color: #202229;
+  font: inherit;
+}
+
+.route-select:focus-visible {
+  outline: 2px solid #3674f2;
+}
+
+[data-route-view] .route-swipe-track {
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  transform: none !important;
+}
+
+.route-swipe-track > .swiper-slide {
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+[data-route-view] .swiper-button-prev,
+[data-route-view] .swiper-button-next {
+  cursor: pointer;
+}
+
+#__next.route-market-page,
+#__next.route-muted-background {
+  background: #f3f4f6;
+}
+
+.route-media-placeholder {
+  pointer-events: none;
+}
+
+@media (max-width: 1023px) {
+  .site-route {
+    overflow-x: clip;
+  }
+
+  [data-route-view] {
+    min-width: 0;
+    max-width: 100%;
+    overflow: clip;
+  }
+
+  .route-news-page [class*="sc-a918b4b9-"] {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .route-news-page [class*="sc-a918b4b9-"] p,
+  .route-news-page [class*="sc-a918b4b9-"] h3 {
+    overflow-wrap: anywhere;
+  }
+}
+
+
+.route-video-preview {
+  position: relative;
+  display: grid;
+  width: 100%;
+  height: var(--route-video-height, 360px);
+  max-height: 85vh;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #090909;
+  color: #fff;
+  text-decoration: none;
+}
+
+.route-video-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.route-video-name,
+.route-video-label,
+.route-video-play {
+  position: absolute;
+}
+
+.route-video-name {
+  top: 16px;
+  left: 16px;
+  font-weight: 700;
+  text-shadow: 0 1px 6px #000;
+}
+
+.route-video-play {
+  padding: 7px 15px;
+  border-radius: 10px;
+  background: #ff0033;
+}
+
+.route-video-label {
+  right: 12px;
+  bottom: 12px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: #000b;
+  font-size: 12px;
+}
+
+.route-trustpilot-logo {
+  display: grid;
+  width: 200px;
+  height: 24px;
+  place-items: center;
+}
+
+.route-trustpilot-logo img {
+  max-width: 110px;
+  max-height: 24px;
+  object-fit: contain;
+}
+

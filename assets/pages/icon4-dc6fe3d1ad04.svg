@@ -1,0 +1,9 @@
+<svg width="36" height="38" viewBox="0 0 36 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 20H8V38H0V20ZM28 12H36V38H28V12ZM14 0H22V38H14V0Z" fill="url(#chart)"/>
+<defs>
+<linearGradient id="chart" x1="0" y1="19" x2="36" y2="19" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F857A6"/>
+<stop offset="1" stop-color="#FF5858"/>
+</linearGradient>
+</defs>
+</svg>
